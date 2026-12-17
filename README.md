@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| **원본** | 2025.04 · Microsoft AI School 팀 프로젝트 · 9인 팀 팀장 · FastAPI + Azure ([`legacy-fastapi/`](legacy-fastapi/) · 태그 [`v2025`](../../tree/v2025)) |
+| **원본** | 2025.04 · Microsoft AI School 팀 프로젝트 · 9인 팀 팀장 · FastAPI + Azure ([`legacy-fastapi/`](legacy-fastapi/) · 브랜치 [`legacy-2025`](../../tree/legacy-2025)) |
 | **재구축** | 2026.12 · 개인 · Flask + Postgres(Neon) + Vercel |
 | **스택** | Python 3.12 · Flask 3 · SQLAlchemy · JWT · BM25F(직접 구현) · Anthropic Claude · pytest |
 
