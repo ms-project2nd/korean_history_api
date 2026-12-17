@@ -1,9 +1,10 @@
-/250409_AzureDB+_gradio.ipynb
-/FastAPI_Azure_MySQL_Template.ipynb
-/250414_AzureDB+_gradio.ipynb
-
+.env
+.venv/
+venv/
 __pycache__/
 *.pyc
-.env
-
-
+.pytest_cache/
+*.db
+uploads/
+.vercel/
+.DS_Store
